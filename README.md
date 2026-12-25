@@ -156,6 +156,8 @@ design-mastery-claude-code/
 ├── .claude-plugin/
 │   ├── marketplace.json        # the design-mastery marketplace
 │   └── plugin.json             # the design-mastery plugin (repo root)
+├── .github/                    # issue forms in ISSUE_TEMPLATE/
+├── .grok/                      # the verify-design-mastery skill
 ├── agents/
 │   ├── design-master.md
 │   ├── brand-architect.md
@@ -184,9 +186,12 @@ design-mastery-claude-code/
 │       └── SKILL.md
 ├── evals/                      # cases for `claude plugin eval`
 ├── pantry/                     # research and the Menu of open work
+├── scripts/                    # check.sh, the one check command, and sync-grok-manifest.py
 ├── setup.sh
 ├── CHANGELOG.md
 ├── CONTRIBUTING.md
+├── GOLD_HAT.md
+├── LEDGER.md                   # the kintsugi ledger
 ├── LICENSE
 └── README.md
 ```
