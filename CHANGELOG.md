@@ -14,7 +14,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 ### Changed
 
 - The README opens with what the plugin holds (3 agents, 4 commands, 5 skills, 27 reference files), the install lines and one command to try, before the badges. The Installation section points to those lines instead of repeating them.
-- The structure tree in the README lists every top-level entry of the repository.
+- The structure tree in the README adds `.github/`, `.grok/`, `scripts/`, `GOLD_HAT.md` and `LEDGER.md`.
 - CONTRIBUTING.md, the header of `scripts/check.sh` and the verify skill say that the check runs locally before a pull request.
 
 ### Removed
