@@ -71,5 +71,5 @@ Removes `scratch/` (the clean configs and any PR clone) from every run, and noth
 ## Helpers
 
 - `bin/control-design-mastery`: the commands above. `--help` prints them.
-- `scripts/check.sh` (repo root): the one check command CI runs on every pull request and on push to `main`.
+- `scripts/check.sh` (repo root): the one check command you run before a pull request.
 - `scripts/check.sh` validates a copy of the repo without `marketplace.json` with `--strict`, so `plugin.json` and every agent, command and skill frontmatter are checked.
