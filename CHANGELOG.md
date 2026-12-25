@@ -4,6 +4,12 @@ All notable changes to Design Mastery for Claude Code are documented in this fil
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project uses [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Added
+
+- `skills/design-principles/scripts/contrast.py` prints the WCAG 2 contrast ratio of two hex colors and pass or fail for AA and AAA (Python standard library only). `/design-audit` now runs it for each text and background pair it scores, so the ratio in a report is computed, and `scripts/check.sh` checks two known ratios.
+
 ## [1.2.0] - 2026-09-30
 
 ### Added

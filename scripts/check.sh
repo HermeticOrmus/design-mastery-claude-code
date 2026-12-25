@@ -58,4 +58,8 @@ else
 fi
 grok plugin list
 
+step "The contrast script computes two known WCAG ratios"
+python3 skills/design-principles/scripts/contrast.py 9CA3AF FFFFFF | grep -F '2.54:1'
+python3 skills/design-principles/scripts/contrast.py 000000 FFFFFF | grep -F '21.00:1'
+
 printf '\ncheck.sh: every check passed\n'

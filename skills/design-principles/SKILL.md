@@ -279,3 +279,4 @@ Read the matching file when a decision needs more depth than the summary above.
 - **references/typography-fundamentals.md**: Type as design element
 - **references/composition-rules.md**: Layout and arrangement
 - **assets/principles-checklist.md**: Evaluation checklist
+- **scripts/contrast.py**: WCAG 2 contrast ratio of two hex colors, computed (`python3 scripts/contrast.py 9CA3AF FFFFFF` prints 2.54:1 and pass or fail for AA and AAA)
