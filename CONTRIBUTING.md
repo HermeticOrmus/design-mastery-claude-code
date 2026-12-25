@@ -45,7 +45,7 @@ claude --plugin-dir .
 # Validate the marketplace manifest
 claude plugin validate .
 
-# Validate the plugin and every agent, command and skill, the way CI does:
+# Validate the plugin and every agent, command and skill, the way scripts/check.sh does:
 # validate a copy without marketplace.json, with warnings treated as errors
 dir=$(mktemp -d)
 git ls-files | grep -v '^.claude-plugin/marketplace.json$' | xargs -d '\n' cp --parents -t "$dir"
@@ -62,6 +62,4 @@ unset CLAUDE_CONFIG_DIR
 claude plugin eval . --no-publish
 ```
 
-`git ls-files` copies only tracked files, so `git add` new files before the strict check. CI ([`.github/workflows/check.yml`](.github/workflows/check.yml), running `bash scripts/check.sh`) runs the same validation and clean-config install on every pull request. A first-time contributor's CI run waits until a maintainer approves it, so a pending check on your first pull request is expected.
-</content>
-</invoke>
+`git ls-files` copies only tracked files, so `git add` new files before the strict check. `bash scripts/check.sh` runs the same validation and the clean-config installs locally; it needs `claude`, `grok`, `jq`, `git` and `python3` on PATH. There is no hosted CI, so run it before you open a pull request.
