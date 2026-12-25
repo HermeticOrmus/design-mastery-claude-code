@@ -8,7 +8,7 @@
   <em>Learn from Saul Bass, Dieter Rams, and the masters -- through code</em>
 </p>
 
-3 agents, 4 commands, 5 skills and 27 reference files on design principles, designers and movements, for Claude Code and Grok Build.
+3 agents, 4 commands, 5 skills and 27 reference files on design principles, designers, movements and brand systems, for Claude Code and Grok Build.
 
 Install it from inside Claude Code:
 
