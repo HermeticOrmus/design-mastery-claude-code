@@ -49,6 +49,14 @@ Check:
 - [ ] Accessibility - WCAG AA contrast ratios
 - [ ] Emotional alignment - colors match brand personality
 
+Compute every contrast ratio, never estimate one. For each text and background pair you score, run the script that ships with this plugin and report the ratio it prints:
+
+```bash
+python3 "${CLAUDE_PLUGIN_ROOT}/skills/design-principles/scripts/contrast.py" 9CA3AF FFFFFF
+```
+
+It takes two hex colors (3 or 6 digits, `#` optional) and prints the WCAG 2 ratio, then pass or fail for AA and AAA, normal and large text. The example prints `2.54:1`, which fails AA for normal text. When a color cannot be read as a hex value (a screenshot, a gradient, an image behind text), say that the pair was not computed.
+
 **Questions to Ask**:
 - Does the color palette tell a consistent story?
 - Can colorblind users navigate effectively?
@@ -89,6 +97,8 @@ Check:
 - [ ] Touch targets - at least 24x24px (WCAG 2.2 AA), 44x44px recommended (AAA, Apple HIG)
 - [ ] Alt text - images have descriptions
 - [ ] Motion consideration - reduced motion options
+
+Score color contrast from computed ratios: run `contrast.py` (the command under Color Usage above) for each text and background pair, and list each pair with the ratio the script printed and its pass or fail, not an estimate.
 
 **Questions to Ask**:
 - Can this be used with keyboard only?
