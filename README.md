@@ -8,6 +8,29 @@
   <em>Learn from Saul Bass, Dieter Rams, and the masters -- through code</em>
 </p>
 
+3 agents, 4 commands, 5 skills and 27 reference files on design principles, designers, movements and brand systems, for Claude Code and Grok Build.
+
+Install it from inside Claude Code:
+
+```
+/plugin marketplace add HermeticOrmus/design-mastery-claude-code
+/plugin install design-mastery@design-mastery
+```
+
+Or in Grok Build, from a terminal:
+
+```bash
+grok plugin install HermeticOrmus/design-mastery-claude-code
+```
+
+Then audit a design:
+
+```
+/design-audit [screenshot path, URL, code, or description]
+```
+
+The audit scores eight dimensions: Visual Hierarchy, Typography, Color Usage, Spacing & Layout, Consistency, Accessibility, Emotional Impact and Usability.
+
 <p align="center">
   <a href="https://github.com/HermeticOrmus/design-mastery-claude-code/stargazers"><img src="https://img.shields.io/github/stars/HermeticOrmus/design-mastery-claude-code?style=flat-square&color=aa8142" alt="Stars" /></a>
   <a href="https://github.com/HermeticOrmus/design-mastery-claude-code/blob/main/LICENSE"><img src="https://img.shields.io/github/license/HermeticOrmus/design-mastery-claude-code?style=flat-square&color=aa8142" alt="License" /></a>
@@ -17,27 +40,20 @@
 
 ---
 
-A comprehensive design knowledge plugin that brings timeless design wisdom to AI-assisted development. Learn from legendary designers, apply fundamental principles, and build professional brand identities.
-
 ## What This Is
 
-Design Mastery is a Claude Code plugin that transforms how you approach visual design. Instead of vague aesthetic requests, you'll have access to:
+A plugin of design knowledge for Claude Code and Grok Build. It covers:
 
-- **Deep knowledge** of design principles (Gestalt, hierarchy, color theory)
-- **Wisdom from masters** (Saul Bass, Massimo Vignelli, Dieter Rams, Paula Scher)
+- **Design principles** (Gestalt, hierarchy, color theory)
+- **The masters** (Saul Bass, Massimo Vignelli, Dieter Rams, Paula Scher)
 - **Historical context** (Bauhaus, Swiss Style, Memphis, and beyond)
-- **Practical commands** for brand building and design evaluation
+- **Commands** for brand building and design evaluation
 
 ## Installation
 
 ### Install from Claude Code
 
-```
-/plugin marketplace add HermeticOrmus/design-mastery-claude-code
-/plugin install design-mastery@design-mastery
-```
-
-The same thing from a terminal:
+The two `/plugin` lines at the top of this page install it from inside Claude Code. The same thing from a terminal:
 
 ```bash
 claude plugin marketplace add HermeticOrmus/design-mastery-claude-code
@@ -48,11 +64,7 @@ Or from a clone of this repository, run `./setup.sh`. It registers the checkout 
 
 ### Install in Grok Build
 
-Grok Build loads the same plugin. The repository root is the plugin, so it installs directly, with no marketplace:
-
-```bash
-grok plugin install HermeticOrmus/design-mastery-claude-code
-```
+Grok Build loads the same plugin. The repository root is the plugin, so the `grok plugin install` line at the top of this page installs it directly, with no marketplace.
 
 From a clone, `./setup.sh --grok` installs it through the `grok` CLI; `--list` and `--uninstall` work the same way. Grok Build uninstalls plugins by name only, and [LibreUIUX](https://github.com/HermeticOrmus/LibreUIUX-Claude-Code) also ships a plugin named `design-mastery`. If you install both, `./setup.sh --grok --uninstall` skips the name rather than remove the wrong copy. This plugin has no hooks.
 
