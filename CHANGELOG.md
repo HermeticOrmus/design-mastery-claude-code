@@ -9,6 +9,21 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 ### Added
 
 - `skills/design-principles/scripts/contrast.py` prints the WCAG 2 contrast ratio of two hex colors and pass or fail for AA and AAA (Python standard library only). `/design-audit` now runs it for each text and background pair it scores, so the ratio in a report is computed, and `scripts/check.sh` checks two known ratios.
+- `scripts/check.sh`, the one check command: it validates the plugin with Claude Code and with Grok Build and installs it into a clean config of each. `.grok/skills/verify-design-mastery/` holds a verify skill with one file per feature and the helper `bin/control-design-mastery`.
+
+### Changed
+
+- The README opens with what the plugin holds (3 agents, 4 commands, 5 skills, 27 reference files), the install lines and one command to try, before the badges. The Installation section points to those lines instead of repeating them.
+- The structure tree in the README adds `.github/`, `.grok/`, `scripts/`, `GOLD_HAT.md` and `LEDGER.md`.
+- CONTRIBUTING.md, the header of `scripts/check.sh` and the verify skill say that the check runs locally before a pull request.
+
+### Removed
+
+- The hosted CI workflows in `.github/workflows/`. `bash scripts/check.sh` runs the same checks locally.
+
+### Fixed
+
+- `commands/premium-landing.md` has the `name` field in its frontmatter, like the other three commands.
 
 ## [1.2.0] - 2026-09-30
 

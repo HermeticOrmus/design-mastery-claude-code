@@ -183,7 +183,8 @@ design-mastery-claude-code/
 │   ├── design-principles/
 │   │   ├── SKILL.md
 │   │   ├── assets/
-│   │   └── references/
+│   │   ├── references/
+│   │   └── scripts/            # contrast.py, the WCAG contrast ratio of two colors
 │   ├── design-masters/
 │   │   ├── SKILL.md
 │   │   └── references/
